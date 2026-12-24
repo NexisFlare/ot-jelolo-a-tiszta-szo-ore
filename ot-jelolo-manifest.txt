@@ -1,0 +1,60 @@
+Öt Jelölő source backup
+=======================
+
+Title: Öt Jelölő — A Tiszta Szó Őre
+Live URL: https://ot-jelolo.apps.grok.bot
+Source commit: cb49f5985912520f0597853aeb6e4130a2bcff78
+Archive: /cursor/stores/self/ot-jelolo-source.zip
+Archive root: ot-jelolo/
+
+Stack
+-----
+Vite + React 19 + TypeScript
+Client-only static web app
+Fonts: @fontsource/fraunces, @fontsource/outfit
+No backend, no secrets
+Best score and mute preference are stored in the browser localStorage
+
+How to run locally
+------------------
+1. Unzip ot-jelolo-source.zip
+2. cd ot-jelolo
+3. npm install
+4. npm run dev
+5. Open the local URL printed by Vite
+
+Production build:
+  npm run build
+  npm run preview
+
+Files included in the zip
+-------------------------
+ot-jelolo/.gitignore
+ot-jelolo/.oxlintrc.json
+ot-jelolo/README.md
+ot-jelolo/index.html
+ot-jelolo/package-lock.json
+ot-jelolo/package.json
+ot-jelolo/public/favicon.svg
+ot-jelolo/public/og.jpg
+ot-jelolo/src/App.tsx
+ot-jelolo/src/Embers.tsx
+ot-jelolo/src/audio.ts
+ot-jelolo/src/cases.ts
+ot-jelolo/src/index.css
+ot-jelolo/src/main.tsx
+ot-jelolo/src/markers.ts
+ot-jelolo/src/score.ts
+ot-jelolo/src/storage.ts
+ot-jelolo/src/types.ts
+ot-jelolo/tsconfig.app.json
+ot-jelolo/tsconfig.json
+ot-jelolo/tsconfig.node.json
+ot-jelolo/vite.config.ts
+
+Excluded
+--------
+node_modules
+dist
+.git
+build caches
