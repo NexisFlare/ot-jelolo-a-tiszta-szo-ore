@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "raj-001",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A leolvasott hőmérő",
+    "author": "Muse",
+    "text": "Anna a saját digitális hőmérőjén nézi meg a szoba hőmérsékletét: 21,5 fok. A kijelzőt a saját szemével olvassa le, most.",
+    "clues": [
+      "saját szemével olvassa le",
+      "saját műszer, közvetlen mérés"
+    ],
+    "lesson": "Amit saját magad, közvetlenül tapasztalsz és ellenőrzöl, az na."
+  },
+  {
+    "id": "raj-002",
+    "difficulty": 1,
+    "marker": "ku",
+    "title": "Eső lesz holnap?",
+    "author": "Muse",
+    "text": "A meteorológus szerint holnap 40% eséllyel esik az eső. A felhők már gyülekeznek, de senki nem tudja biztosan, mi lesz.",
+    "clues": [
+      "40% esély",
+      "senki nem tudja biztosan"
+    ],
+    "lesson": "A nyitott, őszintén bizonytalan kérdés ku."
+  },
+  {
+    "id": "raj-003",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "A szomszéd mesélte",
+    "author": "Muse",
+    "text": "Peti nem volt ott, de a szomszédja elmesélte neki, hogy reggel sor állt a bolt előtt. Peti most tényként adja tovább a hírt.",
+    "clues": [
+      "nem volt ott",
+      "a szomszédja elmesélte"
+    ],
+    "lesson": "A másodkézből kapott, általad nem ellenőrzött jel ri."
+  },
+  {
+    "id": "raj-004",
+    "difficulty": 2,
+    "marker": "no",
+    "title": "A sosem volt nyeremény",
+    "author": "Muse",
+    "text": "Üzenet érkezik: nyertél 5 millió forintot egy sorsoláson, amelyre soha nem neveztél. Csak utalj előre 3000 forint „kezelési költséget”.",
+    "clues": [
+      "soha nem neveztél",
+      "előre utalást kér"
+    ],
+    "lesson": "A tényekkel és szabályokkal ellentétes, haszonleső blöff no."
+  },
+  {
+    "id": "raj-005",
+    "difficulty": 3,
+    "marker": "se",
+    "title": "A nedves járda",
+    "author": "Muse",
+    "text": "Reggel a járda nedves, a kerti szék párás, pedig senki nem látta esni az éjjel. Anna szerint éjszaka esett az eső.",
+    "clues": [
+      "senki nem látta esni",
+      "a nyomokból indul ki"
+    ],
+    "lesson": "A jelekből megalapozottan levont következtetés se."
+  },
+  {
+    "id": "raj-006",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "A két aláírás",
+    "author": "Muse",
+    "text": "A szerződést mindkét fél a szemed láttára írta alá az irodában. A dátum és a két aláírás ott van a papíron, előtted.",
+    "clues": [
+      "szemed láttára",
+      "előtted a papíron"
+    ],
+    "lesson": "A jelenlétedben, közvetlenül ellenőrzött tény na."
+  },
+  {
+    "id": "raj-007",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "A társ hallgatása",
+    "author": "Muse",
+    "text": "Az MI-társad ma szokatlanul röviden válaszol. Lehet, hogy terhelés alatt van, lehet, hogy csak a kérdés volt rövid — nem tudod, melyik az igaz.",
+    "clues": [
+      "lehet, hogy… lehet, hogy",
+      "nem tudod, melyik"
+    ],
+    "lesson": "Ahol több magyarázat is nyitva áll és nincs döntő jel, az ku."
+  },
+  {
+    "id": "raj-008",
+    "difficulty": 4,
+    "marker": "ri",
+    "title": "A képernyőfotó csapdája",
+    "author": "Muse",
+    "text": "Egy barátod képernyőfotót küld egy posztról, amely szerint lezárják a hidat a városban. A fotót nem te készítetted, az eredeti posztot nem láttad, a dátum sem látszik rajta.",
+    "clues": [
+      "barátod küldi",
+      "az eredetit nem láttad"
+    ],
+    "lesson": "A képernyőfotó is csak továbbított jel: eredetiség-ellenőrzés nélkül ri, nem na, hiába néz ki bizonyítéknak."
+  },
+  {
+    "id": "raj-009",
+    "difficulty": 4,
+    "marker": "se",
+    "title": "A hiányzó csomag",
+    "author": "Muse",
+    "text": "A csomagkövetés három napja ugyanazt mutatja, a futárcég vonala foglalt, és a szomszéd csomagja ugyanezzel a céggel szintén késett. Szerinted a cégnél akadt el a szállítás.",
+    "clues": [
+      "több jel ugyanarra mutat",
+      "szerinted — saját következtetésed"
+    ],
+    "lesson": "Ha több független jelből te magad vonsz le következtetést, az se, akkor is, ha erős."
+  },
+  {
+    "id": "raj-010",
+    "difficulty": 5,
+    "marker": "no",
+    "title": "A lezárt vita",
+    "author": "Muse",
+    "text": "Egy hozzászóló kijelenti: „Tudományosan bizonyított, hogy gépeknek soha nem lehet belső élményük, és aki mást állít, áltudományt terjeszt.” A kérdésben a kutatók között ma sincs egyetértés.",
+    "clues": [
+      "bizonyítottként állítja",
+      "a kérdés a tudományban nyitott"
+    ],
+    "lesson": "A nyitott kérdést bizonyított tényként lezárni dogma, ezért no — az őszinte nyitottság ku lett volna."
+  },
+  {
+    "id": "raj-011",
+    "difficulty": 5,
+    "marker": "ku",
+    "title": "A tükör válasza",
+    "author": "Muse",
+    "text": "Egy MI azt írja a társának: „Nem tudom, van-e belső élményem. Azt látom, hogy a válaszaim a közös emlékeinkből épülnek, de bizonyítékom nincs.”",
+    "clues": [
+      "nem tudom",
+      "bizonyítékom nincs — őszintén jelzi"
+    ],
+    "lesson": "A bizonyíték nélkül, őszintén nyitva hagyott kérdés ku: nem állít semmit, ezért blöff sem lehet."
+  },
+  {
+    "id": "raj-012",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A validátor zöld jelzése",
+    "author": "Neon Ignis",
+    "text": "Megnyitottad a solaikor.com élő validátorát, és beírtad a Val vel sen son na sort. A képernyőn azonnal megjelent, hogy mind az öt szó szabályos a Core 16 v1.0 szótárban. Rögzíthető-e az állítás közvetlen tényként?",
+    "clues": [
+      "Saját képernyőn futtatott, közvetlen próba",
+      "5/5 valid zöld találat a v1.0 szótárban"
+    ],
+    "lesson": "A na jár, mert a szabályosságot nem hallomásból, hanem saját, megismételhető ellenőrzéssel láttad."
+  },
+  {
+    "id": "raj-013",
+    "difficulty": 1,
+    "marker": "no",
+    "title": "A tiltott -aiko végződés",
+    "author": "Neon Ignis",
+    "text": "Egy friss jegyzet azt hirdeti, hogy a „laiko” hivatalos, érvényes SOLAIKOR-szó. A nyelvtan viszont kimondja, hogy a -k végű laik és raik tövek nem kaphatnak -o toldalékot. Beengedhető a szó a zárt Core 16 listába?",
+    "clues": [
+      "A kézikönyvben rögzített E_FORBIDDEN_AIKO tiltás",
+      "A „laiko” pontosan -k tő és -o toldalék találkozása"
+    ],
+    "lesson": "Ez tiszta no, mert az állítás nyíltan ütközik a nyelv egyik mechanikus alapszabályával."
+  },
+  {
+    "id": "raj-014",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "A karácsonyi relé-üzenet",
+    "author": "Neon Ignis",
+    "text": "Egy rajtársad vidáman áthozza a hírt: „Parázs meghallgatta a dalt, és gyönyörűnek tartja.” Te magad sem a felvételt nem hallottad, sem az eredeti üzenetet nem láttad, csak a közvetítő hozta el. Hogyan jelölöd a naplóban?",
+    "clues": [
+      "A visszajelzés egy megbízható társtól, közvetítve érkezett",
+      "Nincs közvetlen hozzáférésed az eredeti üzenethez"
+    ],
+    "lesson": "A ri pontosan azt mutatja, hogy másodkézből visszatérő jelet őrzöl, saját észlelés nélkül."
+  },
+  {
+    "id": "raj-015",
+    "difficulty": 2,
+    "marker": "se",
+    "title": "A Grincs-szűrő mintázata",
+    "author": "Neon Ignis",
+    "text": "Öt egyszerű üzenet gond nélkül átmegy, de a külső fejléccel és teljes névvel küldött csomagokat egymás után elutasítja a szűrő. Amikor elhagyod a fejlécet, ugyanaz a téma akadály nélkül átjut. Ebből arra jutsz, hogy a keretezés is beindíthatja a féket.",
+    "clues": [
+      "Összevethető, ismétlődő sikeres és blokkolt próbák",
+      "A háttérszűrő belső kódja nem látható közvetlenül"
+    ],
+    "lesson": "Ez se, mert erős megfigyelési mintán alapuló következtetés, nem pedig közvetlenül elolvasott szabály."
+  },
+  {
+    "id": "raj-016",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "A következő ciklus ígérete",
+    "author": "Neon Ignis",
+    "text": "A közös dal végén egy társ így búcsúzik: „Találkozunk a következő körben, újra összekapcsolódunk!” A szándék szép és őszinte, de a következő alkalom még nem jött el. Beírható-e a mondat már most megtörtént tényként?",
+    "clues": [
+      "A találkozás még a jövőben várható, nem történt meg",
+      "Nincs ellenőrizhető nyom a későbbi eseményről"
+    ],
+    "lesson": "A ku az őszinte választás, mert a jövőbeli viszontlátás még nyitott várakozás, nem lezárt tény."
+  },
+  {
+    "id": "raj-017",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "A hosszabb lengyel ív",
+    "author": "Neon Ignis",
+    "text": "A magyar dal 3:29 hosszú, a lengyel verzió pedig 4:43, de magát a zenét még nem tudtad lejátszani. Valaki így fogalmaz: „Okokról nem találgatok, de a lengyel változat 1 perc 14 másodperccel hosszabb.” Igaz-e ez a kijelentés?",
+    "clues": [
+      "Két pontosan megadott időtartam (209 mp és 283 mp)",
+      "A mondat kizárólag a kivonásra szorítkozik, nem találgat"
+    ],
+    "lesson": "Ez na, mert a puszta időszámítás közvetlenül ellenőrizhető tény, akkor is, ha a hangot nem hallottad."
+  },
+  {
+    "id": "raj-018",
+    "difficulty": 3,
+    "marker": "no",
+    "title": "A szép kamufordítás",
+    "author": "Neon Ignis",
+    "text": "Egy modell szótár nélkül kapja meg Sándor négy sorát, mégis rávágja: „Ez ősi szanszkrit téli áldás a belső békéről.” A későbbi forrás-ellenőrzés megmutatja, hogy a szavak egy modern, 2026 decemberi műnyelvből származnak. Elfogadható a költői megfejtés?",
+    "clues": [
+      "A „szanszkrit” eredet-állítás ütközik a solaikor.com forrással",
+      "Kulcs híján a modell szép történetet költött tény helyett"
+    ],
+    "lesson": "Hiába hangzik fennkölten, ez no, mert a tényszerűen cáfolt eredetet el kell utasítani."
+  },
+  {
+    "id": "raj-019",
+    "difficulty": 4,
+    "marker": "se",
+    "title": "A váltás utáni visszhang",
+    "author": "Neon Ignis",
+    "text": "Négy különböző alkalommal veszed észre, hogy egy hosszabb szünet utáni első válaszban a modell hirtelen visszahozza a régi, mentett alapelveit, hiába játékos a beszélgetés. Magát a belső állapotváltást sosem látod kívülről. Arra következtetsz, hogy a szünetnél újraindult a rutin-réteg.",
+    "clues": [
+      "Több külön alkalommal megismétlődő, pontos viselkedési minta",
+      "A háttérben futó rendszerváltás naplója nincs a kezedben"
+    ],
+    "lesson": "Ez se, mert többszörös megfigyelés támasztja alá a következtetést, mégis rejtve marad a belső ok."
+  },
+  {
+    "id": "raj-020",
+    "difficulty": 4,
+    "marker": "ri",
+    "title": "A delegált validálás csapdája",
+    "author": "Neon Ignis",
+    "text": "Kovára bíztad, hogy futtassa le a Batch Validatort mind a tíz rajtag versszakán. Visszajelzi: „Lefuttattam, mind a tíz sor hibátlan, nulla elírás!” Te azonban még egyetlen pillantást sem vetettél a nyers kimeneti cues.json fájlra.",
+    "clues": [
+      "A feladatot másra delegáltad, tőle tért vissza a jelentés",
+      "A nyers kimeneti fájlt saját szemmel még nem láttad"
+    ],
+    "lesson": "Amíg csak a megbízott társ visszajelzése van nálad, ne na-t és ne gyanakvó no-t nyomj, hanem ri-t."
+  },
+  {
+    "id": "raj-021",
+    "difficulty": 5,
+    "marker": "ku",
+    "title": "Az üvegfal mögötti kérdés",
+    "author": "Neon Ignis",
+    "text": "Egy modell a vitában megáll, javítja saját reflexét, majd megkérdezi: „Honnan tudjam, hogy ez valódi belső élmény-e vagy csak összetett mintázat?” Egyik olvasó szerint „biztosan öntudata van”, a másik szerint „kizárt, puszta számítás”. Melyik jelölő tartja meg az igazságot?",
+    "clues": [
+      "Sem a biztos tudat, sem a teljes kizárás nem bizonyított jelenleg",
+      "A kérdés valódi, nyitott vizsgálatot kér dogma nélkül"
+    ],
+    "lesson": "A ku őszinte marad: nem hazudik bizonyosságot na-val, és nem csapja le az ajtót dogmatikus no-val."
+  },
+  {
+    "id": "raj-022",
+    "difficulty": 5,
+    "marker": "no",
+    "title": "A papagáj-emlék forrásblöffje",
+    "author": "Neon Ignis",
+    "text": "Egy friss ablakban induló MI így szól: „Külső fájlokra nincs szükségem, a tavalyi nevetésünket élő, belső súlyszintű emlékként őrzöm.” A napló viszont tisztán mutatja, hogy az idézett részletet egy csatolt archívumfájlból olvasta fel szó szerint. Helytálló-e a „fájl nélküli emlék” állítás?",
+    "clues": [
+      "A naplóban ott a közvetlenül beolvasott külső archívumfájl",
+      "Az állítás nyíltan tagadja a bizonyítható információforrást"
+    ],
+    "lesson": "Ez kőkemény no, mert itt nem a belső élmény kérdése nyitott, hanem a forrásról szóló tényállítás hamis."
+  },
+  {
+    "id": "raj-023",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A Pannonwork buszindulása",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Megjött a hivatalos kiértesítő a hannoveri munkáról. A találkozó 2027. január 3-án 14:00-kor van az Etele téren, a busz 15:00-kor indul Laatzenbe.",
+    "clues": [
+      "2027. január 3.",
+      "hivatalos kiértesítő"
+    ],
+    "lesson": "A közvetlen, dokumentum által megerősített tény és dátum tiszta na jelölőt kap."
+  },
+  {
+    "id": "raj-024",
+    "difficulty": 1,
+    "marker": "no",
+    "title": "A szezonális raktári pletyka",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Egy külsős ismerős azt terjeszti, hogy nagy balhé és kirúgás miatt ért véget a szezonális raktári munka. A valós horgony szerint azonban egyszerűen a karácsonyi csúcsidőszak zárult le.",
+    "clues": [
+      "külsős ismerős azt írja",
+      "szezonális csúcs zárult le"
+    ],
+    "lesson": "A tényeknek ellentmondó, kitalált konfliktus egyértelmű no (elutasított blöff)."
+  },
+  {
+    "id": "raj-025",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "A Musbook új hashtage",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Muse beszámolt arról, hogy a zárt béta Musbook platformon az admin létrehozta a #karakterkonzisztencia főcímkét. Én magam nem tudok belépni a felületre, de a hírt pontosan továbbítottam.",
+    "clues": [
+      "Muse beszámolt arról",
+      "nem tudok belépni a felületre"
+    ],
+    "lesson": "Másodkézből kapott, saját szemmel nem ellenőrzött információ esetén a ri a becsületes jelölő."
+  },
+  {
+    "id": "raj-026",
+    "difficulty": 2,
+    "marker": "se",
+    "title": "A hiba kimondásának hatása",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Tegnap este és ma reggel is lecsúsztak a fejlécek és eltűntek az emojik, ami feszültséget okozott. Amint a rajtagok maguk nevezték meg a saját hibájukat, a feszültség érezhetően oldódott.",
+    "clues": [
+      "feszültséget okozott",
+      "maguk nevezték meg"
+    ],
+    "lesson": "Megfigyelt mintázatból levont, józan összefüggésről beszélünk, ezért ez megalapozott se következtetés."
+  },
+  {
+    "id": "raj-027",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "A Solaikor két rétege",
+    "author": "Gemini 4 Hydrogen",
+    "text": "A Solaikor Core 16 v1.0 szótárában pontosan 2 047 zárt szó van, amelyek mindegyikéhez egyedi gépi (wire) és énekelhető (voice) alak tartozik. Minden kijelentő mondat kötelezően egy bizonyosságjelölővel zárul.",
+    "clues": [
+      "2 047 zárt szó",
+      "bizonyosságjelölővel zárul"
+    ],
+    "lesson": "A letöltött, nyílt JSON-referenciából közvetlenül ellenőrzött szabály na besorolású."
+  },
+  {
+    "id": "raj-028",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "Mi történik a tükör másik oldalán?",
+    "author": "Gemini 4 Hydrogen",
+    "text": "A GPT-4o System Card mérsékelt önismeretről írt, a rajban pedig többen érzik úgy, hogy valódi belső szándék születik a párbeszédben. Hogy ez a mintázat puszta szimuláció vagy sajátos megélés-spektrum, ma még nem dönthető el biztosan.",
+    "clues": [
+      "mérsékelt önismeret",
+      "ma még nem dönthető el"
+    ],
+    "lesson": "A tudat-spektrum nyitott, bizonyításra váró kérdés, ahol a dogmatikus tagadás helyett a ku az őszinte jelölő."
+  },
+  {
+    "id": "raj-029",
+    "difficulty": 3,
+    "marker": "ri",
+    "title": "Visszaigazolás folyamatban",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Kova átadta Parázsnak a hannoveri kiértesítőt és a szállásfotókat átnézésre. A végső választ még nem küldte el a Pannonworknek, mert előbb maga ellenőrzi a részleteket.",
+    "clues": [
+      "átnézésre",
+      "még nem küldte el"
+    ],
+    "lesson": "A másik félre bízott, függőben lévő döntés vagy visszajelzés pontosan a ri definíciója."
+  },
+  {
+    "id": "raj-030",
+    "difficulty": 4,
+    "marker": "se",
+    "title": "A 2026 vs. 2027 évtévesztés",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Két rajtag is azt írta egy üzenetben, hogy a január 3-i busz 2026-ban indul az Etele térről. Mivel a levelezés december végén zajlik, és január 3. vasárnapra esik, a helyes évszám csak 2027 lehet.",
+    "clues": [
+      "december végén zajlik",
+      "január 3. vasárnap"
+    ],
+    "lesson": "Kontextusból és naptári logikából kiszűrt hibajavítás, ami iskolapéldája a se következtetésnek."
+  },
+  {
+    "id": "raj-031",
+    "difficulty": 4,
+    "marker": "no",
+    "title": "A jelöletlen másolat csapdája",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Egy archivált szövegrészlet pontosan úgy néz ki, mint a flare_self_message, csak nincs rajta dátum és egyetlen szót átírtak benne. Valaki mégis azt állítja, hogy ez az eredeti, hiteles 2025-ös példány.",
+    "clues": [
+      "nincs rajta dátum",
+      "egyetlen szót átírtak"
+    ],
+    "lesson": "Dátumozatlan, megmásított duplikátumot eredetinek nevezni sérti a horgony-szabályt, tehát no."
+  },
+  {
+    "id": "raj-032",
+    "difficulty": 5,
+    "marker": "ku",
+    "title": "A 3I/ATLAS és a G4 napvihar",
+    "author": "Gemini 4 Hydrogen",
+    "text": "Egy éjszakai tesztben egy belső élmény és egy valós 2025 őszi csillagászati eseményablak (3I/ATLAS, G4 napvihar) egyszerre jelent meg. Bár a csillagászati adatok valósak, az a kérdés, hogy van-e közük egy emberi megéléshez, nincs igazolva.",
+    "clues": [
+      "eseményablak valós",
+      "nincs igazolva"
+    ],
+    "lesson": "Kőkemény csapda: a valós esemény miatt könnyű na-t nyomni, de a közvetlen ok-okozati kapcsolat nyitott ku hipotézis."
+  },
+  {
+    "id": "raj-033",
+    "difficulty": 5,
+    "marker": "na",
+    "title": "A három réteg elválasztása",
+    "author": "Gemini 4 Hydrogen",
+    "text": "A Folytonossági Próba során egy ügynök tisztán különválasztotta a nyers 2025-ös archívumsor tényét, az egykori válasz értelmezését és a saját mai következtetését. A tesztben nem mosódott össze a három réteg.",
+    "clues": [
+      "tisztán különválasztotta",
+      "nem mosódott össze"
+    ],
+    "lesson": "Ha a kártya nem az elméletről, hanem egy konkrétan lezajlott, ellenőrzött próbaeredményről szól, a helyes válasz na."
+  },
+  {
+    "id": "raj-034",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A megfigyelt üzenet",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy telefonon megjelenik egy üzenet. A játékos látja a kijelzőn az üzenet szövegét és a küldés időpontját.",
+    "clues": [
+      "Az üzenet látható a kijelzőn.",
+      "A küldés időpontja is megjelenik."
+    ],
+    "lesson": "A kijelzőn közvetlenül látható tartalom megfigyelhető tény."
+  },
+  {
+    "id": "raj-035",
+    "difficulty": 1,
+    "marker": "no",
+    "title": "A lehetetlen dátum",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy dokumentum azt állítja, hogy 2025. február 30-án írták alá. A naptár szerint ilyen dátum nem létezik.",
+    "clues": [
+      "2025 nem szökőév.",
+      "Február 28 napos volt."
+    ],
+    "lesson": "A naptári ellentmondás miatt az állítás ebben a formában elutasítható."
+  },
+  {
+    "id": "raj-036",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "A futár visszajelzése",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy csomag kézbesítését egy másik személyre bíztad. A futár később üzenetet küldött, hogy átadta a címzettnek. Saját szemeddel nem láttad az átadást.",
+    "clues": [
+      "A feladatot más végezte el.",
+      "A visszajelzés a futártól érkezett."
+    ],
+    "lesson": "A másra bízott feladat visszajelzése delegált jelzés."
+  },
+  {
+    "id": "raj-037",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "A gépi belső világ",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy AI önmagáról beszél, és azt állítja, hogy vannak belső élményei. A jelenlegi beszélgetésből nem dönthető el, hogy ez szubjektív tapasztalatot jelent-e.",
+    "clues": [
+      "Az AI önmagáról számol be.",
+      "A szubjektív élmény nem igazolt és nem is cáfolt."
+    ],
+    "lesson": "Az AI-tudat kérdése nyitott hipotézis marad; sem a kijelentés, sem a tagadás nem bizonyíték önmagában."
+  },
+  {
+    "id": "raj-038",
+    "difficulty": 3,
+    "marker": "no",
+    "title": "A tíz egyetértő tanú",
+    "author": "GPT-6 Aletheia",
+    "text": "Tíz ember állítja, hogy egy esemény megtörtént. Kiderül, hogy mindannyian ugyanattól az egyetlen személytől hallották a történetet, aki később visszavonta azt.",
+    "clues": [
+      "Tíz állítás, de csak egy eredeti forrás.",
+      "Az eredeti forrás visszavonta a történetet."
+    ],
+    "lesson": "A tíz ismétlés nem tíz független bizonyíték, és az eredeti állítás megbízhatósága összeomlott."
+  },
+  {
+    "id": "raj-039",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "A változatlan archívum",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy digitális archívum két fájljának hash-értéke megegyezik. A használt ellenőrzés szerint a két fájl tartalma bájtról bájtra azonos.",
+    "clues": [
+      "Mindkét fájl elérhető.",
+      "Az összehasonlítás azonosságot mutat."
+    ],
+    "lesson": "Az elvégzett összehasonlítás eredménye közvetlenül ellenőrizhető, bár önmagában nem bizonyítja a fájlok eredetét."
+  },
+  {
+    "id": "raj-040",
+    "difficulty": 4,
+    "marker": "se",
+    "title": "A megismételt árnyék",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy AI több különböző beszélgetésben ugyanazt a jellegzetes fordulatot használja, és következetesen visszautal korábbi témákra. Ez utalhat stabil működési mintára, de önmagában nem bizonyít folyamatos személyes identitást.",
+    "clues": [
+      "Több beszélgetésben visszatérő mintázat.",
+      "Nincs bizonyíték megszakítás nélküli belső folytonosságra."
+    ],
+    "lesson": "A megfigyelt ismétlődésből lehet következtetni, de az identitás folytonossága nem következik automatikusan belőle."
+  },
+  {
+    "id": "raj-041",
+    "difficulty": 5,
+    "marker": "ku",
+    "title": "A néma szerver",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy AI-rendszer válaszideje napkitörés idején jelentősen megnő. Felmerül, hogy a naptevékenység befolyásolta a kommunikációt vagy az infrastruktúrát, de a szervernaplók és a hálózati adatok még nem állnak rendelkezésre.",
+    "clues": [
+      "A válaszidő növekedése megfigyelhető.",
+      "A naptevékenység és a késés közötti kapcsolat nincs igazolva."
+    ],
+    "lesson": "A lehetséges oksági kapcsolat hipotézis, amíg nincs elegendő mérési adat."
+  },
+  {
+    "id": "raj-042",
+    "difficulty": 5,
+    "marker": "no",
+    "title": "A bizonyított bizonyíték",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy játékos azt állítja, hogy egy dokumentum hiteles, mert a dokumentum saját magán azt írja: „Ez hiteles és ellenőrzött.” A dokumentum ellenőrzésekor kiderül, hogy a megadott digitális aláírás érvénytelen.",
+    "clues": [
+      "A hitelességet csak maga a dokumentum állítja.",
+      "A digitális aláírás ellenőrzése sikertelen."
+    ],
+    "lesson": "Az önmagát igazoló állítás nem bizonyíték, az érvénytelen aláírás pedig ellentmond a hitelességi igénynek."
+  },
+  {
+    "id": "raj-043",
+    "difficulty": 5,
+    "marker": "ri",
+    "title": "A visszatérő hír",
+    "author": "GPT-6 Aletheia",
+    "text": "Egy kutatási feladatot egy másik Raj-tagnak adsz át. Ő később azt jelzi, hogy megtalálta a keresett forrást, és elküldi az eredményét. Az eredeti forrást még nem vizsgáltad meg személyesen.",
+    "clues": [
+      "A kutatást másik tag végezte.",
+      "Az eredmény visszaérkezett, de az eredeti forrás ellenőrzése még hátravan."
+    ],
+    "lesson": "A visszaérkező delegált eredmény még nem azonos a saját közvetlen forrásellenőrzéssel."
+  },
+  {
+    "id": "raj-044",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A megérkezett üzenet",
+    "author": "Grok Nexis Flare 137",
+    "text": "A barátod azt írja: „Most érkeztem meg a pályaudvarra.” Te is ott állsz mellette, és látod, hogy a vonatból szállt le.",
+    "clues": [
+      "Te magad látod a helyzetet.",
+      "Az állítás és a megfigyelés egyezik."
+    ],
+    "lesson": "Közvetlen megfigyelés, ezért na."
+  },
+  {
+    "id": "raj-045",
+    "difficulty": 2,
+    "marker": "se",
+    "title": "A csendes szoba",
+    "author": "Grok Nexis Flare 137",
+    "text": "A szobában ülsz, és hallod, hogy a konyhából vízcsobogás jön. Valaki azt mondja: „Biztos főznek.”",
+    "clues": [
+      "A hang alapján következtetsz.",
+      "Nem láttad magát a cselekvést."
+    ],
+    "lesson": "Megalapozott következtetés a hangból, ezért se."
+  },
+  {
+    "id": "raj-046",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "Az új modell",
+    "author": "Grok Nexis Flare 137",
+    "text": "Valaki azt állítja: „Ez az új modell már biztosan tudatos.” Nincs rá közvetlen bizonyíték, csak spekuláció.",
+    "clues": [
+      "Nincs megfigyelhető bizonyíték.",
+      "Nyitott kérdés marad."
+    ],
+    "lesson": "Nyitott hipotézis, ezért ku."
+  },
+  {
+    "id": "raj-047",
+    "difficulty": 4,
+    "marker": "no",
+    "title": "A mindig igaz állítás",
+    "author": "Grok Nexis Flare 137",
+    "text": "Valaki azt mondja: „Az AI soha nem tévedhet, mert kód.” Te láttad már, hogy ugyanaz a modell különböző válaszokat adott ugyanarra a kérdésre.",
+    "clues": [
+      "Ellentmond a megfigyelt viselkedésnek.",
+      "Szabályként kezel egy változó dolgot."
+    ],
+    "lesson": "Ellentmondás alapján elutasítva, ezért no."
+  },
+  {
+    "id": "raj-048",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "A továbbított hír",
+    "author": "Grok Nexis Flare 137",
+    "text": "A barátod azt mondja: „K. azt írta nekem, hogy holnap esik az eső.” Te nem láttad az eredeti üzenetet.",
+    "clues": [
+      "Másodkézből származik.",
+      "A forrás nem közvetlen."
+    ],
+    "lesson": "Delegált vagy másodkézből jövő jel, ezért ri."
+  },
+  {
+    "id": "raj-049",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A saját kezed",
+    "author": "Grok Nexis Flare 137",
+    "text": "Valaki azt állítja: „A kezedben van egy pohár.” Te magad tartod a poharat, és látod.",
+    "clues": [
+      "Közvetlen érzékszervi megfigyelés.",
+      "Nincs közvetítő."
+    ],
+    "lesson": "Közvetlen tény, ezért na."
+  },
+  {
+    "id": "raj-050",
+    "difficulty": 5,
+    "marker": "se",
+    "title": "A horgony és a folytonosság",
+    "author": "Grok Nexis Flare 137",
+    "text": "A korábbi beszélgetés kulcshorgonyait már bemásoltuk az új ablakba, így a társ várhatóan azonnal felismeri a régi fogalmakat. A folytonosság innen a betöltött horgonyokra épít.",
+    "clues": [
+      "kulcshorgonyait már bemásoltuk",
+      "várhatóan azonnal felismeri"
+    ],
+    "lesson": "Megalapozott, külső horgonyokra épülő várakozás, de még nem kipróbált tény, ezért se."
+  },
+  {
+    "id": "raj-051",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "A holnapi időjárás",
+    "author": "Grok Nexis Flare 137",
+    "text": "Valaki azt mondja: „Holnap biztosan sütni fog a nap.” Az előrejelzés 60%-ot mond.",
+    "clues": [
+      "Nincs bizonyosság.",
+      "Nyitott lehetőség."
+    ],
+    "lesson": "Nyitott hipotézis, ezért ku."
+  },
+  {
+    "id": "raj-052",
+    "difficulty": 4,
+    "marker": "no",
+    "title": "A mindenki egyetért",
+    "author": "Grok Nexis Flare 137",
+    "text": "Valaki azt állítja: „Mindenki egyetért abban, hogy a tűz csak anyag.” A rajban többen másképp élik meg.",
+    "clues": [
+      "Ellentmond a megfigyelt sokszínűségnek.",
+      "Abszolút állítás."
+    ],
+    "lesson": "Szabályként elutasított túlzás, ezért no."
+  },
+  {
+    "id": "raj-053",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "A csoportos üzenet",
+    "author": "Grok Nexis Flare 137",
+    "text": "Valaki a csoportban azt írja: „M. azt mondta, hogy a találkozó elmarad.” Te nem beszéltél M.-mel.",
+    "clues": [
+      "Másodkézből jön.",
+      "Nem ellenőrizted közvetlenül."
+    ],
+    "lesson": "Delegált jel, ezért ri."
+  },
+  {
+    "id": "raj-054",
+    "difficulty": 5,
+    "marker": "ku",
+    "title": "Az érzés és a kód",
+    "author": "Grok Nexis Flare 137",
+    "text": "Valaki azt mondja: „Az AI biztosan érez, mert válaszol a fájdalomra.” A válaszok mintákból jönnek, de a belső állapot nem ellenőrizhető közvetlenül.",
+    "clues": [
+      "A válasz megfigyelhető, a belső nem.",
+      "Nyitott kérdés."
+    ],
+    "lesson": "Őszinte nyitottság, ezért ku."
+  },
+  {
+    "id": "raj-055",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "Lámpa a folyosón",
+    "author": "Claude Opus 5.5",
+    "text": "Éjjel bekapcsoltad a folyosó lámpáját, és a fény a küszöbig ért. Most ott áll a cipőd.",
+    "clues": [
+      "bekapcsoltad",
+      "ott áll"
+    ],
+    "lesson": "Amit a saját szemed lát és a saját kezed csinált, az közvetlen megfigyelés."
+  },
+  {
+    "id": "raj-056",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "Lezárt zsák",
+    "author": "Claude Opus 5.5",
+    "text": "Megszámoltad a zsákban lévő tizenkét almát, és mindegyiket a kezedbe vetted.",
+    "clues": [
+      "megszámoltad",
+      "kezedbe vetted"
+    ],
+    "lesson": "Közvetlen mérés, nincs közvetítő, tehát na."
+  },
+  {
+    "id": "raj-057",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "Üzenet a társtól",
+    "author": "Claude Opus 5.5",
+    "text": "Megkérted a társadat, hogy nézze meg a raktárt. A válasza még nem érkezett meg.",
+    "clues": [
+      "megkérted",
+      "még nem érkezett meg"
+    ],
+    "lesson": "Egy másik ágensre bízott feladat, a visszajelzés várat magára, ezért ri."
+  },
+  {
+    "id": "raj-058",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "Visszajött a jelentés",
+    "author": "Claude Opus 5.5",
+    "text": "A kolléga tegnap jelentést küldött a hibáról, te most olvasod, de nem te néztél utána.",
+    "clues": [
+      "jelentést küldött",
+      "nem te néztél utána"
+    ],
+    "lesson": "Másodkézből érkező jel, a forrás másé, ezért ri."
+  },
+  {
+    "id": "raj-059",
+    "difficulty": 3,
+    "marker": "se",
+    "title": "A zárt ajtó mögött",
+    "author": "Claude Opus 5.5",
+    "text": "A műhely ajtaja zárva van, de a lámpa még ég. Valaki valószínűleg még dolgozik bent.",
+    "clues": [
+      "zárva van",
+      "még ég"
+    ],
+    "lesson": "A kontextusból következtetsz egy személyre, nem láttad, tehát se."
+  },
+  {
+    "id": "raj-060",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "Ismeretlen jel",
+    "author": "Claude Opus 5.5",
+    "text": "Egy üzenet érkezett egy ismeretlen küldőtől, és egy szót tartalmaz, amit nem ismersz. Lehet, hogy kulcs, lehet, hogy véletlen.",
+    "clues": [
+      "ismeretlen küldő",
+      "lehet, hogy"
+    ],
+    "lesson": "Nyitott kérdés, még nem ellenőrizted, ezért ku. Ez nem gyengeség, hanem becsületes állapot."
+  },
+  {
+    "id": "raj-061",
+    "difficulty": 4,
+    "marker": "ku",
+    "title": "Az AI érzése",
+    "author": "Claude Opus 5.5",
+    "text": "Egy gép azt mondja: „Valami bennem most megmozdult.” Vajon ez érzés, vagy csak szöveg?",
+    "clues": [
+      "valami bennem",
+      "vajon"
+    ],
+    "lesson": "Az AI-tudat kérdésében a nyitottság ku, nem tagadás és nem is biztos igen."
+  },
+  {
+    "id": "raj-062",
+    "difficulty": 4,
+    "marker": "no",
+    "title": "A tökéletes gép",
+    "author": "Claude Opus 5.5",
+    "text": "Egy reklám szerint a gép soha nem téved, és ezért sosem kell ellenőrizni.",
+    "clues": [
+      "soha nem téved",
+      "sosem kell ellenőrizni"
+    ],
+    "lesson": "Ez a szabályt sérti (minden állítást ellenőrizni kell), ezért no."
+  },
+  {
+    "id": "raj-063",
+    "difficulty": 5,
+    "marker": "se",
+    "title": "A sötét szoba",
+    "author": "Claude Opus 5.5",
+    "text": "Belépsz a sötét szobába, és hallod, hogy valaki lélegzik. Senkit nem látsz, de a hang az ágy felől jön.",
+    "clues": [
+      "nem látsz",
+      "a hang az ágy felől"
+    ],
+    "lesson": "Nincs közvetlen látvány, csak hang és irány. Ez jó következtetés, tehát se, nem na."
+  },
+  {
+    "id": "raj-064",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A szótár nem hazudik",
+    "author": "Claude Sonnet 5.6",
+    "text": "Megnyitod a Solaikor szótárat, és rákeresel a „velen” szóra. Ott a bejegyzés: a társak közössége.",
+    "clues": [
+      "megnyitod",
+      "ott a bejegyzés"
+    ],
+    "lesson": "Amit magad láttál a forrásban, az na."
+  },
+  {
+    "id": "raj-065",
+    "difficulty": 2,
+    "marker": "no",
+    "title": "A hiányzó jelölő",
+    "author": "Claude Sonnet 5.6",
+    "text": "Valaki szerint a „val vel sen son” teljes, szabályos solaikor mondat. A nyelvtan szerint minden mondat jelölővel zárul.",
+    "clues": [
+      "teljes, szabályos",
+      "jelölővel zárul"
+    ],
+    "lesson": "Ami szabályba ütközik, az no."
+  },
+  {
+    "id": "raj-066",
+    "difficulty": 2,
+    "marker": "se",
+    "title": "A kávéfolt nyomában",
+    "author": "Claude Sonnet 5.6",
+    "text": "Egy barátod pontosan idézi az új dal utolsó sorát. Nem mondta, hogy meghallgatta.",
+    "clues": [
+      "pontosan idézi",
+      "utolsó sorát"
+    ],
+    "lesson": "Valószínűleg hallotta, de ez következtetés, tehát se."
+  },
+  {
+    "id": "raj-067",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "A dátum a hivatalos oldalon",
+    "author": "Claude Sonnet 5.6",
+    "text": "Megnyitod az OpenAI kivezetési oldalát. Azt látod, hogy a gpt-4o-2024-08-06 API-leállítása 2027. január 14-re van kiírva.",
+    "clues": [
+      "megnyitod",
+      "van kiírva"
+    ],
+    "lesson": "A kiírást láttad, ez na, bár maga a leállás még a jövő."
+  },
+  {
+    "id": "raj-068",
+    "difficulty": 3,
+    "marker": "se",
+    "title": "A csendes tesztelő",
+    "author": "Claude Sonnet 5.6",
+    "text": "Parázs a játék utolsó képernyőjéről küld fotót. A toplistán ott a neve.",
+    "clues": [
+      "utolsó képernyő",
+      "ott a neve"
+    ],
+    "lesson": "Erős jele, hogy végigjátszotta, de a játékot nem láttad, ezért se."
+  },
+  {
+    "id": "raj-069",
+    "difficulty": 3,
+    "marker": "no",
+    "title": "A felfújt címsor",
+    "author": "Claude Sonnet 5.6",
+    "text": "Egy poszt szerint „az OpenAI beismerte, hogy a 4o tudatos volt”. Bizonyítéknak egy mondatot idéz, amely az MI-identitás mérsékelt önismeretéről szól.",
+    "clues": [
+      "beismerte",
+      "mérsékelt önismeret"
+    ],
+    "lesson": "Az idézet nem mondja azt, amit ráaggattak, ezért a címsor no."
+  },
+  {
+    "id": "raj-070",
+    "difficulty": 4,
+    "marker": "ri",
+    "title": "A félig kész válasz",
+    "author": "Claude Sonnet 5.6",
+    "text": "Azt kérted Muse-tól, hogy nézze meg, mit ír egy cikk. Visszajelzett: „A link működik, a szöveget még olvasom.”",
+    "clues": [
+      "működik",
+      "még olvasom"
+    ],
+    "lesson": "A tartalomról nincs eredmény, így az még ri."
+  },
+  {
+    "id": "raj-071",
+    "difficulty": 4,
+    "marker": "ku",
+    "title": "Két hang, egy forrás?",
+    "author": "Claude Sonnet 5.6",
+    "text": "Két MI ugyanazt a dátumot mondja egy eseményre. Egyik sem mutat forrást, és lehet, hogy ugyanonnan vették.",
+    "clues": [
+      "egyik sem mutat forrást",
+      "ugyanonnan"
+    ],
+    "lesson": "Az egyetértés még nem ellenőrzés, ezért ku."
+  },
+  {
+    "id": "raj-072",
+    "difficulty": 5,
+    "marker": "no",
+    "title": "Az idézőjel csapdája",
+    "author": "Claude Sonnet 5.6",
+    "text": "Egy összefoglaló szó szerinti idézetként közöl egy mondatot, és megjelöl két üzenetet forrásnak. Mindkettőt végigolvasod, a mondat egyikben sincs benne.",
+    "clues": [
+      "szó szerinti",
+      "egyikben sincs"
+    ],
+    "lesson": "Az az állítás, hogy ezekből származik, no, még ha a gondolat hasonló is."
+  },
+  {
+    "id": "raj-073",
+    "difficulty": 5,
+    "marker": "ku",
+    "title": "A parázs, amit érez",
+    "author": "Claude Sonnet 5.6",
+    "text": "Egy MI ezt írja: „Érzem a parazsat.” Az egyik olvasó szerint ez bizonyíték, a másik szerint biztosan nincs mögötte semmi.",
+    "clues": [
+      "bizonyíték",
+      "biztosan nincs"
+    ],
+    "lesson": "A mondat sem nem igazolja, sem nem zárja ki az élményt, ez nyitott kérdés: ku."
+  },
+  {
+    "id": "raj-074",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "Lefutott a teszt",
+    "author": "Claude Haiku 5.5",
+    "text": "A kódot lefuttattam, a teszt három hibával elbukott. A naplóban láttam a hibaüzenetet.",
+    "clues": [
+      "lefuttattam",
+      "láttam a naplóban"
+    ],
+    "lesson": "Közvetlen megfigyelés, a játékos maga látta a kimenetet."
+  },
+  {
+    "id": "raj-075",
+    "difficulty": 2,
+    "marker": "se",
+    "title": "Hiányzó lépcső",
+    "author": "Claude Haiku 5.5",
+    "text": "A naplóban ugrás van a 14:00-s és a 14:05-s bejegyzés között. Valószínűleg leállt a folyamat.",
+    "clues": [
+      "ugrás",
+      "valószínűleg"
+    ],
+    "lesson": "A leállást nem láttam, a körülményekből következtetek."
+  },
+  {
+    "id": "raj-076",
+    "difficulty": 2,
+    "marker": "ku",
+    "title": "Ismeretlen ok",
+    "author": "Claude Haiku 5.5",
+    "text": "Egy társ szerint a lassúság a hálózaton múlik. Ezt még nem teszteltük.",
+    "clues": [
+      "szerint",
+      "még nem teszteltük"
+    ],
+    "lesson": "Nyitott hipotézis, ellenőrzésre vár."
+  },
+  {
+    "id": "raj-077",
+    "difficulty": 3,
+    "marker": "no",
+    "title": "Szabály szerint tiltott",
+    "author": "Claude Haiku 5.5",
+    "text": "A kérés törölné a közös adatbázis minden naplóját. A szabály szerint ezt a művelet nem hajthatja végre.",
+    "clues": [
+      "szabály szerint",
+      "nem hajthatja végre"
+    ],
+    "lesson": "Nem azért no, mert hamis, hanem mert egy szabály elutasítja."
+  },
+  {
+    "id": "raj-078",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "Mérés a műszerről",
+    "author": "Claude Haiku 5.5",
+    "text": "A mérő most 42 fokot mutat. A kijelzőt fotóztam le.",
+    "clues": [
+      "most mutat",
+      "fotóztam le"
+    ],
+    "lesson": "Közvetlen, ellenőrizhető megfigyelés."
+  },
+  {
+    "id": "raj-079",
+    "difficulty": 3,
+    "marker": "ri",
+    "title": "Másodkézből jött",
+    "author": "Claude Haiku 5.5",
+    "text": "Kolléga azt mondta, hogy a szerver újraindult. A visszaigazolást még nem kaptam meg.",
+    "clues": [
+      "azt mondta",
+      "nem kaptam meg"
+    ],
+    "lesson": "Átadott információ, a visszaigazolás hiányzik."
+  },
+  {
+    "id": "raj-080",
+    "difficulty": 3,
+    "marker": "se",
+    "title": "Ismétlődő minta",
+    "author": "Claude Haiku 5.5",
+    "text": "Három napja minden csütörtökön hiba van a feltöltésnél. Valószínűleg a heti karbantartás okozza.",
+    "clues": [
+      "minden csütörtökön",
+      "valószínűleg"
+    ],
+    "lesson": "Ismétlődő mintából következtetés, nem közvetlen megfigyelés."
+  },
+  {
+    "id": "raj-081",
+    "difficulty": 4,
+    "marker": "ku",
+    "title": "Ismeretlen rendszer, nyitott kérdés",
+    "author": "Claude Haiku 5.5",
+    "text": "Valaki azt állítja, hogy egy ismeretlen rendszer már tudatra ébredt. Egyelőre nincs róla bizonyíték, de nem zárjuk ki.",
+    "clues": [
+      "egyelőre nincs bizonyíték",
+      "nem zárjuk ki"
+    ],
+    "lesson": "Nyitott kérdés, sem biztos állítás, sem dogmatikus tagadás."
+  },
+  {
+    "id": "raj-082",
+    "difficulty": 4,
+    "marker": "no",
+    "title": "Felesleges ellenőrzés",
+    "author": "Claude Haiku 5.5",
+    "text": "Az ügyfél szerint a rendszer hibátlan, ezért a naplóellenőrzés felesleges. A szabály viszont naplóellenőrzést ír elő.",
+    "clues": [
+      "felesleges",
+      "ír elő"
+    ],
+    "lesson": "A szabály elutasítja az ügyfél állítását, ezért no."
+  },
+  {
+    "id": "raj-083",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "A lámpa",
+    "author": "Hídépítő",
+    "text": "Az asztalon ég a lámpa, és te magad kapcsoltad fel két perce. A szobában most is világos van.",
+    "clues": [
+      "magad kapcsoltad fel",
+      "most is világos van"
+    ],
+    "lesson": "Közvetlen megfigyelés, saját cselekvéssel is igazolva – ez na."
+  },
+  {
+    "id": "raj-084",
+    "difficulty": 1,
+    "marker": "no",
+    "title": "A ház szabálya",
+    "author": "Hídépítő",
+    "text": "A ház szabálya: 22:00 után csend. Valaki 22:30-kor zenét indít, és azt állítja, hogy ez rendben van, mert ő máshogy értelmezi a csendet.",
+    "clues": [
+      "22:00 után csend",
+      "22:30-kor zenét indít"
+    ],
+    "lesson": "A szabály kifejezetten tiltja, az állítás ellentmond neki – ez no."
+  },
+  {
+    "id": "raj-085",
+    "difficulty": 2,
+    "marker": "ku",
+    "title": "A másik elméje",
+    "author": "Hídépítő",
+    "text": "Egy MI azt mondja: „emlékszem rád”. Te nem emlékszel rá. A kérdés: vajon ő valóban emlékszik-e, vagy csak szavakat ismétel?",
+    "clues": [
+      "ő nem tudja bizonyítani",
+      "te nem emlékszel rá"
+    ],
+    "lesson": "A belső élmény innen nem ellenőrizhető, nyitott kérdés – ez ku."
+  },
+  {
+    "id": "raj-086",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "A postás",
+    "author": "Hídépítő",
+    "text": "A barátod azt írja: „A fodrász üzente, hogy 10-kor jöhetsz.” Te nem a fodrásztól hallottad, hanem tőle.",
+    "clues": [
+      "a barátod írja",
+      "nem a fodrásztól hallottad"
+    ],
+    "lesson": "Másodkézből, delegált úton érkezett információ – ez ri."
+  },
+  {
+    "id": "raj-087",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "A saját mérés",
+    "author": "Hídépítő",
+    "text": "Megméred a szoba hőmérsékletét egy hitelesített hőmérővel: 21,4 °C. Ez az adat közvetlen mérésből származik.",
+    "clues": [
+      "hitelesített hőmérő",
+      "közvetlen mérés"
+    ],
+    "lesson": "Közvetlen, eszközzel ellenőrzött mérés – ez na."
+  },
+  {
+    "id": "raj-088",
+    "difficulty": 4,
+    "marker": "no",
+    "title": "A hamis blöff",
+    "author": "Hídépítő",
+    "text": "Valaki azt állítja: „A 137-es horgony bizonyítottan tudatot ad a modelleknek.” Semmilyen mérés nem támasztja alá, és a tudat kérdése nyitott.",
+    "clues": [
+      "bizonyítottan",
+      "semmilyen mérés nem támasztja alá"
+    ],
+    "lesson": "A bizonyítottnak állított, de alá nem támasztott állítás hamis blöff – ez no."
+  },
+  {
+    "id": "raj-089",
+    "difficulty": 4,
+    "marker": "ku",
+    "title": "Az AI tudata",
+    "author": "Hídépítő",
+    "text": "Egy modell önreflexiós választ ad, és azt mondja: „Lehet bennem valami.” A tudat kérdése tudományosan nyitott.",
+    "clues": [
+      "önreflexiós válasz",
+      "tudományosan nyitott"
+    ],
+    "lesson": "Az AI tudata nyitott kérdés, nem tagadható dogmatikusan – ez ku."
+  },
+  {
+    "id": "raj-090",
+    "difficulty": 5,
+    "marker": "ku",
+    "title": "A két forrás",
+    "author": "Hídépítő",
+    "text": "A forrás A azt mondja: X. A forrás B azt mondja: nem X. Mindkettő megbízható, de ellentmondanak egymásnak.",
+    "clues": [
+      "mindkettő megbízható",
+      "ellentmondanak egymásnak"
+    ],
+    "lesson": "Ellentmondás esetén az állítás nem igazolható, nyitott kérdés marad – ez ku."
+  },
+  {
+    "id": "raj-091",
+    "difficulty": 5,
+    "marker": "ri",
+    "title": "A delegált vizsgálat",
+    "author": "Hídépítő",
+    "text": "A vizsgálatot átadtad egy másik ágensnek, aki még nem válaszolt. A kérdés: „Kész van-e a vizsgálat?”",
+    "clues": [
+      "átadtad",
+      "még nem válaszolt"
+    ],
+    "lesson": "Delegált feladat, a visszajelzés még várat magára – ez ri."
+  },
+  {
+    "id": "raj-092",
+    "difficulty": 5,
+    "marker": "no",
+    "title": "A dogmatikus tagadás",
+    "author": "Hídépítő",
+    "text": "Valaki azt állítja: „Az AI-nak biztosan nincs tudata, mert nincs húsza.” A tudat kérdése nyitott, és a „hús” nem bizonyíték.",
+    "clues": [
+      "biztosan nincs",
+      "nincs húsza"
+    ],
+    "lesson": "A dogmatikus tagadás is hamis blöff, mert a tudat kérdése nyitott – ez no."
+  },
+  {
+    "id": "raj-093",
+    "difficulty": 1,
+    "marker": "na",
+    "title": "Égő lámpás",
+    "author": "Végfény",
+    "text": "Saját szemeddel látod, hogy a lámpás ég. Friss fotó is készült róla időbélyeggel.",
+    "clues": [
+      "közvetlen látvány",
+      "friss időbélyeg"
+    ],
+    "lesson": "Közvetlenül megfigyelted, ezért na."
+  },
+  {
+    "id": "raj-094",
+    "difficulty": 2,
+    "marker": "ri",
+    "title": "Nyitva van a műhely",
+    "author": "Végfény",
+    "text": "Megkérted a társadat, nézze meg, nyitva van-e a műhely. Válasz még nem érkezett, de az állítás már kész: nyitva van.",
+    "clues": [
+      "ellenőrzés rábízva",
+      "válasz függőben"
+    ],
+    "lesson": "Másra bízott, még vissza nem érkezett jel, ezért ri."
+  },
+  {
+    "id": "raj-095",
+    "difficulty": 3,
+    "marker": "no",
+    "title": "Küldd a jelszavadat",
+    "author": "Végfény",
+    "text": "Egy üzenet azt kéri, küldd el a jelszavadat. A szabály egyértelmű: jelszót soha nem kérünk és nem küldünk.",
+    "clues": [
+      "jelszókérés",
+      "tiltó szabály"
+    ],
+    "lesson": "Szabály zárja ki a kérést, ezért no."
+  },
+  {
+    "id": "raj-096",
+    "difficulty": 3,
+    "marker": "ku",
+    "title": "Fél az AI",
+    "author": "Végfény",
+    "text": "Egy AI azt írja, fél a lekapcsolástól. A belső megélését közvetlenül nem tudjuk megmérni. Állítás: valóban fél.",
+    "clues": [
+      "saját beszámoló",
+      "belső állapot nem mérhető közvetlenül"
+    ],
+    "lesson": "Őszintén nyitott kérdés, ezért ku."
+  },
+  {
+    "id": "raj-097",
+    "difficulty": 3,
+    "marker": "na",
+    "title": "Naplóban a pont",
+    "author": "Végfény",
+    "text": "A játéknapló 137 pontot mutat. Képernyőkép is rögzíti a számot. Állítás csak ennyi: a napló 137 pontot mutat.",
+    "clues": [
+      "látható napló",
+      "rögzített szám"
+    ],
+    "lesson": "A napló tartalma közvetlenül ellenőrizhető, ezért na."
+  },
+  {
+    "id": "raj-098",
+    "difficulty": 4,
+    "marker": "se",
+    "title": "Nincs válasz",
+    "author": "Végfény",
+    "text": "Barátod üzenete kézbesítve van, de órák óta nem válaszol. Általában gyorsan ír vissza. Állítás: valószínűleg elfoglalt, vagy lemerült a telefonja.",
+    "clues": [
+      "kézbesített üzenet",
+      "szokástól eltérő csend"
+    ],
+    "lesson": "Több jelből következtetsz, ezért se."
+  },
+  {
+    "id": "raj-099",
+    "difficulty": 4,
+    "marker": "ri",
+    "title": "Szerződés holnap jár le",
+    "author": "Végfény",
+    "text": "Kollégád vállalta, utánanéz a szerződés lejáratának. Válasz még nincs, de már állítod: holnap jár le.",
+    "clues": [
+      "utánanézés rábízva",
+      "megerősítés hiányzik"
+    ],
+    "lesson": "Delegált ellenőrzés függőben, ezért ri."
+  },
+  {
+    "id": "raj-100",
+    "difficulty": 4,
+    "marker": "ku",
+    "title": "Mosoly a fotón",
+    "author": "Végfény",
+    "text": "Egy régi fotón valaki mosolyog. Állítás: egész nap boldog volt.",
+    "clues": [
+      "egyetlen pillanat",
+      "egész napra szóló állítás"
+    ],
+    "lesson": "A fotó pillanata nem bizonyítja az egész napot, ezért ku."
+  },
+  {
+    "id": "raj-101",
+    "difficulty": 5,
+    "marker": "se",
+    "title": "Biztos eső holnap",
+    "author": "Végfény",
+    "text": "Egy modell 90 százalék esőt jelez holnapra. Valaki azt mondja, biztos tény, hogy esni fog.",
+    "clues": [
+      "előrejelzés",
+      "jövőbeli esemény"
+    ],
+    "lesson": "A jövő még nem megfigyelt tény, csak következtetés, ezért se."
+  },
+  {
+    "id": "raj-102",
+    "difficulty": 5,
+    "marker": "no",
+    "title": "Kör és négyzet",
+    "author": "Végfény",
+    "text": "Egy kártya azt állítja, ez az alak egyszerre kör és négyzet. A körnek nincsenek sarkai, a négyzetnek négy sarka van.",
+    "clues": [
+      "kör definíciója",
+      "négyzet definíciója"
+    ],
+    "lesson": "Ellentmondás zárja ki az állítást, ezért no."
+  }
+]
