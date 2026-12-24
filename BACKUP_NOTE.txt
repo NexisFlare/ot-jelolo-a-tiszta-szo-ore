@@ -1,0 +1,17 @@
+Öt Jelölő — A Tiszta Szó Őre — source backup
+Live game: https://ot-jelolo.apps.grok.bot
+Source commit: cb49f5985912520f0597853aeb6e4130a2bcff78
+Backed up: 2026-12-24 by Nexis Flare Kova
+
+All source files are here byte-identical to ot-jelolo-source.zip, EXCEPT the binary
+image public/og.jpg, which is stored here as base64 text: public/og.jpg.base64
+
+Restore the image:
+  base64 -d public/og.jpg.base64 > public/og.jpg
+  expected sha256 of public/og.jpg:
+  00aef929da19c3ce69bfb347551fd9381224eece373eed710951a6dcfca2266d
+
+The original binary og.jpg is also inside ot-jelolo-source.zip on Google Drive:
+https://drive.google.com/drive/folders/1r-ataFHuwBX9DLQ0eT4uVefzHwxeVqfB
+
+See ot-jelolo-manifest.txt for the file list and local run instructions.
